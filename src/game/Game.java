@@ -2,20 +2,25 @@ package game;
 
 import characters.Enemy;
 import characters.Hero;
+import characters.enemies.Dragon;
+import characters.enemies.Goblin;
+import characters.enemies.Orc;
+import characters.enemies.Skeleton;
+import characters.heroes.*;
 
 import java.util.Random;
 import java.util.Scanner;
 
 public class Game {
-    Hero warrior = new Hero("Brave Knight", 1, 150, 25, 20);
-    Hero mage = new Hero("Dark Wizard", 1, 80, 45, 5);
-    Hero ninja = new Hero("Shadow Ninja", 1, 100, 35, 10);
-    Hero giant = new Hero("Iron Giant", 1, 200, 15, 30);
+    Hero warrior = new Warrior();
+    Hero mage = new Mage();
+    Hero ninja = new Ninja();
+    Hero giant = new Giant();
 
-    Enemy goblin = new Enemy("Goblin Scout", 60, 15, 5);
-    Enemy skeleton = new Enemy("Skeleton Archer", 75, 25, 8);
-    Enemy orc = new Enemy("Orc Warrior", 130, 30, 15);
-    Enemy dragon = new Enemy("Red Dragon", 250, 50, 25);
+    Enemy goblin = new Goblin();
+    Enemy skeleton = new Skeleton();
+    Enemy orc = new Orc();
+    Enemy dragon = new Dragon();
 
     public void startGame(Scanner scanner) {
 
